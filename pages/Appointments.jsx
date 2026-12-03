@@ -215,11 +215,10 @@ export default function Appointments() {
                   key={tab}
                   type="button"
                   onClick={() => setFilter(tab)}
-                  className={`px-3 py-1.5 rounded-md capitalize transition-colors ${
-                    filter === tab
-                      ? "bg-white text-teal-700 shadow-sm"
-                      : "text-gray-600 hover:text-ink"
-                  }`}
+                  className={`px-3 py-1.5 rounded-md capitalize transition-colors ${filter === tab
+                    ? "bg-white text-teal-700 shadow-sm"
+                    : "text-gray-600 hover:text-ink"
+                    }`}
                 >
                   {tab}
                 </button>
@@ -559,10 +558,7 @@ function AppointmentModal({
             <label className="text-xs font-medium text-ink/70 block mb-1">
               Notes
             </label>
-            <textarea rows={2} placeholder="Optional notes or patient requests" value={form.notes}
-              onChange={(e) => updateField("notes", e.target.value)}
-              className="w-full text-sm px-3 py-2 border border-ink/15 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500"
-            />
+            <textarea rows={2} placeholder="Optional notes or patient requests" value={form.notes} onChange={(e) => updateField("notes", e.target.value)} className="w-full text-sm px-3 py-2 border border-ink/15 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500" />
           </div>
 
           <div className="flex items-center justify-end gap-2 pt-2">

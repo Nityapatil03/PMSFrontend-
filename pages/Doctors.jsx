@@ -112,7 +112,8 @@ export default function Doctors() {
       if (editingId) {
         await api.put(`/doctors/${editingId}`, form);
       } else {
-        await api.post("/doctors", form);
+        await ap
+        i.post("/doctors", form);
       }
       setShowModal(false);
       loadDoctors();
@@ -189,8 +190,8 @@ export default function Doctors() {
               {search
                 ? "Try a different name or specialization"
                 : isAdmin
-                ? "Click '+ Add Doctor' to add a doctor profile"
-                : "No doctors have been added yet"}
+                  ? "Click '+ Add Doctor' to add a doctor profile"
+                  : "No doctors have been added yet"}
             </p>
           </div>
         ) : (
@@ -216,9 +217,8 @@ export default function Doctors() {
                       </div>
                     </div>
                     <span
-                      className={`text-[11px] font-medium px-2.5 py-0.5 rounded-full border ${
-                        statusBadge[doc.status] || statusBadge.Active
-                      }`}
+                      className={`text-[11px] font-medium px-2.5 py-0.5 rounded-full border ${statusBadge[doc.status] || statusBadge.Active
+                        }`}
                     >
                       {doc.status || "Active"}
                     </span>
@@ -425,11 +425,10 @@ export default function Doctors() {
                         key={day}
                         type="button"
                         onClick={() => toggleDay(day)}
-                        className={`px-2.5 py-1 rounded-md text-xs font-medium border transition-colors ${
-                          active
+                        className={`px-2.5 py-1 rounded-md text-xs font-medium border transition-colors ${active
                             ? "bg-teal-600 text-white border-teal-600"
                             : "bg-white text-ink/70 border-ink/15 hover:bg-stone"
-                        }`}
+                          }`}
                       >
                         {day}
                       </button>
@@ -483,8 +482,8 @@ export default function Doctors() {
                   {submitting
                     ? "Saving..."
                     : editingId
-                    ? "Update Doctor"
-                    : "Create Doctor"}
+                      ? "Update Doctor"
+                      : "Create Doctor"}
                 </button>
               </div>
             </form>

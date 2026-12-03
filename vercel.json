@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://pmsbackend-1-9ctk.onrender.com/api/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/server.jsx"
+    }
+  ]
+}
